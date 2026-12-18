@@ -8,25 +8,8 @@ I'm the founder of [NPATEL GROUP LTD](https://github.com/NPATELGROUP-LTD), a sma
 
 Each unit is something I'm building or running. Click one to open it.
 
-<p>
-<a href="https://github.com/SETU-by-NPG">
-<picture>
-<source media="(max-width: 600px)" srcset="assets/setu-sm.svg"><img src="assets/setu.svg" width="100%" align="top" alt="SETU: modular ERP for schools. Java. In development.">
-</picture>
-</a>
-
-<a href="https://www.mrneelpatel.site/work/trressess-platform"><picture><source media="(max-width: 600px)" srcset="assets/trresses-sm.svg"><img src="assets/trresses.svg" width="100%" align="top" alt="The Trresses: website and management portal for a salon and academy. TypeScript. live."></picture>
-</a>
-
-<a href="https://www.enzointeriors.co.uk"><picture><source media="(max-width: 600px)" srcset="assets/enzo-sm.svg"><img src="assets/enzo.svg" width="100%" align="top" alt="Enzo Interiors: Website with CRM and Quote system. TypeScript. Live."></picture>
-</a>
-
-<a href="https://status.npatelgroup.ltd"><picture><source media="(max-width: 600px)" srcset="assets/uptime-sm.svg"><img src="assets/uptime.svg" width="100%" align="top" alt="Uptime Monitor: checks every client site and feeds public status pages. JavaScript. Live."></picture>
-</a>
-
-<a href="https://www.mrneelpatel.site"><picture><source media="(max-width: 600px)" srcset="assets/portfolio-sm.svg"><img src="assets/portfolio.svg" width="100%" align="top" alt="Portfolio: case studies, lab notes and documentation. TypeScript. Live."></picture>
-</a>
-</p>
+<p><a href="https://github.com/SETU-by-NPG"><picture><source media="(max-width: 600px)" srcset="assets/setu-sm.svg"><img src="assets/setu.svg" width="100%" align="top" alt="SETU: modular ERP for schools. Java. In development."></picture></a><a href="https://www.mrneelpatel.site/work/trressess-platform"><picture><source media="(max-width: 600px)" srcset="assets/trresses-sm.svg"><img src="assets/trresses.svg" width="100%" align="top" alt="The Trresses: website and management portal for a salon and academy. TypeScript. live."></picture></a><a href="https://www.enzointeriors.co.uk"><picture><source media="(max-width: 600px)" srcset="assets/enzo-sm.svg"><img src="assets/enzo.svg" width="100%" align="top" alt="Enzo Interiors: Website with CRM and Quote system. TypeScript. Live."></picture>
+</a><a href="https://status.npatelgroup.ltd"><picture><source media="(max-width: 600px)" srcset="assets/uptime-sm.svg"><img src="assets/uptime.svg" width="100%" align="top" alt="Uptime Monitor: checks every client site and feeds public status pages. JavaScript. Live."></picture></a><a href="https://www.mrneelpatel.site"><picture><source media="(max-width: 600px)" srcset="assets/portfolio-sm.svg"><img src="assets/portfolio.svg" width="100%" align="top" alt="Portfolio: case studies, lab notes and documentation. TypeScript. Live."></picture></a></p>
 
 Also on the shelf: **NPG-UI**, the component library my products share, and **MileTrack**, a mileage and hours calculator. Most client code is private, but I'm happy to walk you through a case study.
 
